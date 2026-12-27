@@ -182,7 +182,7 @@ class Artwork(object):
                 width = img.width
                 height = img.height
                 fmt = img.format.lower()
-                mode2depth = {'1': 1, 'L': 8, 'P': 8, 'RGB': 24, 'RGBA': 32,
+                mode2depth = {'1': 1, 'L': 8, 'LA': 16, 'P': 8, 'RGB': 24, 'RGBA': 32,
                               'CMYK': 32, 'YCbCr': 24, 'I': 32, 'F': 32}
                 depth = mode2depth[img.mode]
             except ImportError:
